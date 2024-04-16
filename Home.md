@@ -2,7 +2,7 @@
 
 ## Import module
 ```
-from pslines.pslines import *
+from pslines import *
 ```
 
 ## Horizon line
